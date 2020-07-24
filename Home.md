@@ -1,3 +1,8 @@
 Welcome to the CMI wiki!
 
-I guess I have to link everything from this first page.
+Initial draft, hello :)
+
+- [emotes](https://github.com/mrfdev/CMI/wiki/emotes)
+- [finduser](https://github.com/mrfdev/CMI/wiki/finduser)
+- [placeholders](https://github.com/mrfdev/CMI/wiki/placeholders)
+- [social](https://github.com/mrfdev/CMI/wiki/social)
