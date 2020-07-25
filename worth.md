@@ -14,7 +14,7 @@ List of ALL 1.16.1 [Spigot API material names](https://hub.spigotmc.org/javadocs
 - [worth_1.16.yml](https://github.com/mrfdev/CMI/blob/master/Resources/Alternatives/worth_1.16.yml)
 
 
-## Items that Definatly shouldn't be on your worth.yml
+## Items that definitely shouldn't included (and aren't on the 1.16 worth list)
 These are not obtainable as items
 *  BUBBLE_COLUMN
 *  LEGACY_*
@@ -33,3 +33,15 @@ These are not obtainable as items
 *  PISTON_HEAD
 *  SOUL_FIRE
 *  FIRE
+*  JIGSAW
+
+
+## Items that probably shouldn't included (but are on this 1.16 worth list)
+These are not obtainable as items
+*  *COMMAND* block related items
+*  DEBUG_STICK
+*  KNOWLEDGE_BOOK
+*  *STRUCTURE* block related items
+*  END_PORTAL_FRAME
+*  BARRIER
+*  BEDROCK
