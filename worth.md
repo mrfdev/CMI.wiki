@@ -10,26 +10,7 @@ This one is the one I use live on my 1MB survival server. I can't say it's well 
 ## 1.16 Worth.yml
 
 This is what I use as a tool. Do not use this on a live server. It's meant to `diff` against your existing worth files to find out what you're missing. 
-List of ALL 1.16.1 [Spigot API material names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), this includes `AIR` and `LEGACY_` stuff and I dunno what.. _(Default value is set to 0.01)_
+List of ALL 1.16.1 [Spigot API material names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), this does not include unobtainable ones such as `AIR` and `LEGACY_` (we will list what is excluded). The default $value is set to 0.01.
 - [worth_1.16.yml](https://github.com/mrfdev/CMI/blob/master/Resources/Alternatives/worth_1.16.yml)
 
 
-## Items that Definatly shouldn't be on your worth.yml
-These are not obtainable as items
-*  BUBBLE_COLUMN
-*  LEGACY_*
-*  WATER
-*  END_PORTAL
-*  LAVA
-*  NETHER_PORTAL
-*  *AIR
-*  *_WALL_SIGN
-*  *_wall_torch
-*  *_wall_fans
-*  *_wall_banner
-*  *_wall_skull
-*  *_wall_head
-*  MOVING_PISTON
-*  PISTON_HEAD
-*  SOUL_FIRE
-*  FIRE
