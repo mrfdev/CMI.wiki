@@ -14,3 +14,22 @@ List of ALL 1.16.1 [Spigot API material names](https://hub.spigotmc.org/javadocs
 - [worth_1.16.yml](https://github.com/mrfdev/CMI/blob/master/Resources/Alternatives/worth_1.16.yml)
 
 
+## Items that Definatly shouldn't be on your worth.yml
+These are not obtainable as items
+*  BUBBLE_COLUMN
+*  LEGACY_*
+*  WATER
+*  END_PORTAL
+*  LAVA
+*  NETHER_PORTAL
+*  *AIR
+*  *_WALL_SIGN
+*  *_wall_torch
+*  *_wall_fans
+*  *_wall_banner
+*  *_wall_skull
+*  *_wall_head
+*  MOVING_PISTON
+*  PISTON_HEAD
+*  SOUL_FIRE
+*  FIRE
