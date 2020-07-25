@@ -38,10 +38,10 @@ These are not obtainable as items
 
 ## Items that probably shouldn't included (but are on this 1.16 worth list)
 These are not obtainable as items
-*  *COMMAND* block related items
+*  \*COMMAND* block related items
 *  DEBUG_STICK
 *  KNOWLEDGE_BOOK
-*  *STRUCTURE* block related items
+*  \*STRUCTURE* block related items
 *  END\_PORTAL_FRAME
 *  BARRIER
 *  BEDROCK
