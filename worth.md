@@ -42,6 +42,6 @@ These are not obtainable as items
 *  DEBUG_STICK
 *  KNOWLEDGE_BOOK
 *  *STRUCTURE* block related items
-*  END_PORTAL_FRAME
+*  END\_PORTAL_FRAME
 *  BARRIER
 *  BEDROCK
