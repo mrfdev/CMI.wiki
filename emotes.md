@@ -2,7 +2,7 @@
 
 ## Emotes
 
-This is a `CustomAlias.yml` add-on made by Floris, for CMI 8.7.5.x or newer and Minecraft 1.16.1. 
+This is a `CustomAlias.yml` add-on made by Floris, for CMI 8.7.5.x or newer and Minecraft 1.16.4. 
 
 1MB Emotes allows a server owner to offer a set of creative and fun emotes to their players. And using CMI's built-in `/cmi aliaseditor`, these can be customized on the fly (without having to reload the plugin or restart the server).
 
@@ -16,7 +16,7 @@ Final note: By default the permissions are set to true, and required to get adde
 
 Okay, **let's get started**. Thank you for being interested in this little add-on.
 
-Prequisites. Make sure your Spigot or Paper jar is up to date, as well as CMI. And of course back-up everything before making changes. 
+Prerequisites. Make sure your Spigot or Paper jar is up to date, as well as CMI. And of course back-up everything before making changes. 
 
 ## Download Instructions
 
@@ -26,7 +26,7 @@ Get the .yml file and open it in your favourite YAML editor. Such as Notepad++ o
 
 ## Installation Instructions
 
-After some intial customizing or perhaps stripping all the permission requirements, you could delete the emotes you don't wish to use. 
+After some initial customizing or perhaps stripping all the permission requirements, you could delete the emotes you don't wish to use. 
 
 Then select everything you want to use, and copy it to your clipboard. 
 
