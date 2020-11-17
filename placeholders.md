@@ -2,9 +2,9 @@
 
 ## Placeholders
 
-This is a `CustomText/` add-on made by Floris, for CMI 8.7.5.x or newer and Minecraft 1.16.1. 
+This is a `CustomText/` add-on made by Floris, for CMI 8.7.5.x or newer and Minecraft 1.16.4.
 
-1MB Placeholders allows a server owner to get access to an alternative `/cmi placeholders` overview. They will try to be organized for easier finding, some will repeat because of this. And I will try to include hoverover explanations for them. And clicking them should paste it to in-game chat for easy copying to clipboard.
+1MB Placeholders allows a server owner to get access to an alternative `/cmi placeholders` overview. They will try to be organized for easier finding, some will repeat because of this. And I will try to include hover over explanations for them. And clicking them should paste it to in-game chat for easy copying to clipboard.
 
 A placeholder is super handy and can be used in CMI's hologram, portals, welcome message, in-game chat, prefixes, nameplates, tab list, custom alias commands, interactive commands, dynamic signs, etc. 
 
@@ -14,7 +14,7 @@ Final note: By default the permissions are set to true, and required to get adde
 
 Okay, **let's get started**. Thank you for being interested in this little add-on.
 
-Prequisites. Make sure your Spigot or Paper jar is up to date, as well as CMI. And of course back-up everything before making changes. 
+Prerequisites. Make sure your Spigot or Paper jar is up to date, as well as CMI. And of course backup everything before making changes. 
 
 ## Download Instructions
 
@@ -42,6 +42,6 @@ Basically every placeholder up to CMI version 8.7.3.0
 
 In your console, type: `cmi placeholders`, to get a list of all 123 CMI placeholders.
 
-You can in-game, type: `/cmi placeholders parse %placeholdername%` to test parsing of any placeholder available to CMI, this includes Placeholder API or MvdWPlaceholders API placeholders and/or their extentions (stuff from other plugins).
+You can in-game, type: `/cmi placeholders parse %placeholdername%` to test parsing of any placeholder available to CMI, this includes Placeholder API or MvdWPlaceholders API placeholders and/or their extensions (stuff from other plugins).
 
 Documentation: <https://www.zrips.net/cmi/placeholders/>
