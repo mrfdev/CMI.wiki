@@ -2,17 +2,17 @@
 
 ## finduser
 
-This is a `bash shell script` add-on made by Floris, for CMI 8.7.5.x or newer and Minecraft 1.16.1. 
+This is a `bash shell script` add-on made by Floris, for CMI 8.7.5.x or newer and Minecraft 1.16.4.
 
 1MB finduser.sh allows a server owner from the Command Line Interface (CLI) on most Linux distros and macOS to quickly search through the CMI's sqlite database file to find one or more users matching a username string. Alternatively a UUID can be provided.
 
-Note: This does not curently check against Mojang's API for uuid validation, etc. 
+Note: This does not currently check against Mojang's API for uuid validation, etc. 
 
 Final note: This is a shell script, not something you use in-game, and if you don't know what a shell script is .. to be honest .. I recommend against using it. 
 
 Okay, **let's get started**. Thank you for being interested in this little add-on.
 
-Prequisites. Make sure your Spigot or Paper jar is up to date, as well as CMI. And of course back-up everything before using a script. Invalid use of a script can potentially cause unforeseen issues.
+Prerequisites. Make sure your Spigot or Paper jar is up to date, as well as CMI. And of course backup everything before using a script. Invalid use of a script can potentially cause unforeseen issues.
 
 ## Download Instructions
 
@@ -30,7 +30,7 @@ That's it.  You should now be able to run `./finduser.sh`
 
 ## Usage Instructions.
 
-Input is require, either (part of) a username, or the full UUID. 
+Input is required, either (part of) a username, or the full UUID. 
 
 If you try to run it, it should look like this:
 ```
