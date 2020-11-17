@@ -2,7 +2,7 @@
 
 ## Placeholders
 
-This is a `CustomText/` add-on made by Floris, for CMI 8.7.5.x or newer and Minecraft 1.16.4.
+This is a `CustomText/` add-on made by Floris, for CMI 8.7.10.x or newer and Minecraft 1.16.4.
 
 1MB Placeholders allows a server owner to get access to an alternative `/cmi placeholders` overview. They will try to be organized for easier finding, some will repeat because of this. And I will try to include hover over explanations for them. And clicking them should paste it to in-game chat for easy copying to clipboard.
 
@@ -38,7 +38,7 @@ Type /placeholders, or /cmi placeholders, or /showplaceholders, and see the diff
 
 ## Additional Information.
 
-Basically every placeholder up to CMI version 8.7.3.0
+Basically every placeholder up to CMI version 8.7.10.x
 
 In your console, type: `cmi placeholders`, to get a list of all 123 CMI placeholders.
 
