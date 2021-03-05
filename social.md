@@ -1,3 +1,5 @@
+todo: update to 8.8.x of cmi and 1.16.5, and include instructions for social GUI yml
+
 # :star: 1MoreBlock.com CMI Add-on
 
 ## Social
