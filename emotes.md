@@ -2,7 +2,7 @@
 
 ## Emotes
 
-This is a `CustomAlias.yml` add-on made by Floris, for CMI 8.7.10.x or newer and Minecraft 1.16.4. 
+This is a `CustomAlias.yml` add-on made by Floris, for CMI 9.0.0.3 or newer and Minecraft 1.17.0 
 
 1MB Emotes allows a server owner to offer a set of creative and fun emotes to their players. And using CMI's built-in `/cmi aliaseditor`, these can be customized on the fly (without having to reload the plugin or restart the server).
 
@@ -38,7 +38,7 @@ Optional step, you can now start adding the CMI custom alias emotes permissions 
 
 ## Overview of Emotes included
 
-(This list was last updated on July 21st, 2020)
+(This list was last updated on June 30th, 2021)
 Note: over time as I finalize the emotes, I will explain what each emote does approx. 
 
 - angry
