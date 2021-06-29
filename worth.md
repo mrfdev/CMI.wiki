@@ -5,7 +5,7 @@ This wiki page explains the various worth files on this repository.
 ## 1MB Worth.yml
 
 This one is the one I use live on my 1MB survival server. I can't say it's well balanced, we're always making changes.
-- [worth.yml](https://github.com/mrfdev/CMI/blob/master/live-1mb-2.8.4-mc-1.16.4/plugins/CMI/worth.yml)
+- [worth.yml](https://github.com/mrfdev/CMI/blob/master/live-1mb-2.9.0-mc-1.17.0/plugins/CMI/worth.yml)
 
 ## 1.16 Worth.yml
 
